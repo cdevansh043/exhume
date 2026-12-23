@@ -7,6 +7,8 @@ int fact(int n){
     return n * fact(n-1);
 }
 
+int *make(void) { return 0; }
+
 int main(){
     printf("%d\n", sqaure(fact(4)));
     return 0;
