@@ -3,4 +3,3 @@ __pycache__/
 .pytest_cache/
 cJSON/
 .DS_Store
-notes/
