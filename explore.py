@@ -5,9 +5,11 @@ parser = Parser(Language(tsc.language()))
 
 
 def walk(node):
-    yield node
-    for child in node.children:
-        yield from walk(child)
+    stack = [node]
+    while stack:
+        current = stack.pop()
+        yield current
+        stack.extend(reversed(current.children))
 
 
 def extract_call_graph(source: bytes) -> dict[str, set[str]]:
@@ -34,7 +36,7 @@ def extract_call_graph(source: bytes) -> dict[str, set[str]]:
                         if callee is not None and callee.type == "identifier":
                             calls.add(callee.text.decode())
             
-            graph[func_name] = calls
+            graph.setdefault(func_name, set()).update(calls)
     return graph
 
 
@@ -43,5 +45,3 @@ if __name__ == "__main__":
         source = f.read()
         
     print(extract_call_graph(source))
-
-
