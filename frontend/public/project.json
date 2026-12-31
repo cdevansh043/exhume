@@ -1,0 +1,3286 @@
+{
+  "meta": {
+    "project": "cJSON",
+    "files": 2,
+    "functions": 154,
+    "excluded": [
+      "tests",
+      "test",
+      "fuzzing",
+      "build",
+      ".git",
+      "vendor",
+      "third_party",
+      "examples",
+      "test.c",
+      "test_utils.c"
+    ]
+  },
+  "functions": [
+    {
+      "id": "cJSON.c:cJSON_GetErrorPtr",
+      "name": "cJSON_GetErrorPtr",
+      "file": "cJSON.c",
+      "is_static": false,
+      "complexity": 1,
+      "start_line": 94,
+      "end_line": 97,
+      "fan_in": 0,
+      "fan_out": 0,
+      "status": "public_api"
+    },
+    {
+      "id": "cJSON.c:cJSON_GetStringValue",
+      "name": "cJSON_GetStringValue",
+      "file": "cJSON.c",
+      "is_static": false,
+      "complexity": 2,
+      "start_line": 99,
+      "end_line": 107,
+      "fan_in": 0,
+      "fan_out": 1,
+      "status": "public_api"
+    },
+    {
+      "id": "cJSON.c:cJSON_GetNumberValue",
+      "name": "cJSON_GetNumberValue",
+      "file": "cJSON.c",
+      "is_static": false,
+      "complexity": 2,
+      "start_line": 109,
+      "end_line": 117,
+      "fan_in": 0,
+      "fan_out": 1,
+      "status": "public_api"
+    },
+    {
+      "id": "cJSON.c:cJSON_Version",
+      "name": "cJSON_Version",
+      "file": "cJSON.c",
+      "is_static": false,
+      "complexity": 1,
+      "start_line": 124,
+      "end_line": 130,
+      "fan_in": 0,
+      "fan_out": 0,
+      "status": "public_api"
+    },
+    {
+      "id": "cJSON.c:case_insensitive_strcmp",
+      "name": "case_insensitive_strcmp",
+      "file": "cJSON.c",
+      "is_static": true,
+      "complexity": 6,
+      "start_line": 133,
+      "end_line": 154,
+      "fan_in": 1,
+      "fan_out": 0,
+      "status": "live"
+    },
+    {
+      "id": "cJSON.c:internal_malloc",
+      "name": "internal_malloc",
+      "file": "cJSON.c",
+      "is_static": true,
+      "complexity": 1,
+      "start_line": 165,
+      "end_line": 168,
+      "fan_in": 0,
+      "fan_out": 0,
+      "status": "live"
+    },
+    {
+      "id": "cJSON.c:internal_free",
+      "name": "internal_free",
+      "file": "cJSON.c",
+      "is_static": true,
+      "complexity": 1,
+      "start_line": 169,
+      "end_line": 172,
+      "fan_in": 0,
+      "fan_out": 0,
+      "status": "live"
+    },
+    {
+      "id": "cJSON.c:internal_realloc",
+      "name": "internal_realloc",
+      "file": "cJSON.c",
+      "is_static": true,
+      "complexity": 1,
+      "start_line": 173,
+      "end_line": 176,
+      "fan_in": 0,
+      "fan_out": 0,
+      "status": "live"
+    },
+    {
+      "id": "cJSON.c:cJSON_strdup",
+      "name": "cJSON_strdup",
+      "file": "cJSON.c",
+      "is_static": true,
+      "complexity": 3,
+      "start_line": 188,
+      "end_line": 207,
+      "fan_in": 6,
+      "fan_out": 0,
+      "status": "live"
+    },
+    {
+      "id": "cJSON.c:cJSON_InitHooks",
+      "name": "cJSON_InitHooks",
+      "file": "cJSON.c",
+      "is_static": false,
+      "complexity": 6,
+      "start_line": 209,
+      "end_line": 238,
+      "fan_in": 0,
+      "fan_out": 0,
+      "status": "public_api"
+    },
+    {
+      "id": "cJSON.c:cJSON_New_Item",
+      "name": "cJSON_New_Item",
+      "file": "cJSON.c",
+      "is_static": true,
+      "complexity": 2,
+      "start_line": 241,
+      "end_line": 250,
+      "fan_in": 17,
+      "fan_out": 0,
+      "status": "live"
+    },
+    {
+      "id": "cJSON.c:cJSON_Delete",
+      "name": "cJSON_Delete",
+      "file": "cJSON.c",
+      "is_static": false,
+      "complexity": 8,
+      "start_line": 253,
+      "end_line": 276,
+      "fan_in": 28,
+      "fan_out": 1,
+      "status": "live"
+    },
+    {
+      "id": "cJSON.c:get_decimal_point",
+      "name": "get_decimal_point",
+      "file": "cJSON.c",
+      "is_static": true,
+      "complexity": 1,
+      "start_line": 279,
+      "end_line": 287,
+      "fan_in": 2,
+      "fan_out": 0,
+      "status": "live"
+    },
+    {
+      "id": "cJSON.c:parse_number",
+      "name": "parse_number",
+      "file": "cJSON.c",
+      "is_static": true,
+      "complexity": 26,
+      "start_line": 307,
+      "end_line": 408,
+      "fan_in": 1,
+      "fan_out": 1,
+      "status": "live"
+    },
+    {
+      "id": "cJSON.c:cJSON_SetNumberHelper",
+      "name": "cJSON_SetNumberHelper",
+      "file": "cJSON.c",
+      "is_static": false,
+      "complexity": 4,
+      "start_line": 411,
+      "end_line": 432,
+      "fan_in": 0,
+      "fan_out": 0,
+      "status": "public_api"
+    },
+    {
+      "id": "cJSON.c:cJSON_SetValuestring",
+      "name": "cJSON_SetValuestring",
+      "file": "cJSON.c",
+      "is_static": false,
+      "complexity": 11,
+      "start_line": 435,
+      "end_line": 476,
+      "fan_in": 0,
+      "fan_out": 2,
+      "status": "public_api"
+    },
+    {
+      "id": "cJSON.c:ensure",
+      "name": "ensure",
+      "file": "cJSON.c",
+      "is_static": true,
+      "complexity": 13,
+      "start_line": 490,
+      "end_line": 573,
+      "fan_in": 5,
+      "fan_out": 0,
+      "status": "live"
+    },
+    {
+      "id": "cJSON.c:update_offset",
+      "name": "update_offset",
+      "file": "cJSON.c",
+      "is_static": true,
+      "complexity": 3,
+      "start_line": 576,
+      "end_line": 586,
+      "fan_in": 3,
+      "fan_out": 0,
+      "status": "live"
+    },
+    {
+      "id": "cJSON.c:compare_double",
+      "name": "compare_double",
+      "file": "cJSON.c",
+      "is_static": true,
+      "complexity": 2,
+      "start_line": 589,
+      "end_line": 593,
+      "fan_in": 2,
+      "fan_out": 0,
+      "status": "live"
+    },
+    {
+      "id": "cJSON.c:print_number",
+      "name": "print_number",
+      "file": "cJSON.c",
+      "is_static": true,
+      "complexity": 12,
+      "start_line": 596,
+      "end_line": 663,
+      "fan_in": 1,
+      "fan_out": 3,
+      "status": "live"
+    },
+    {
+      "id": "cJSON.c:parse_hex4",
+      "name": "parse_hex4",
+      "file": "cJSON.c",
+      "is_static": true,
+      "complexity": 9,
+      "start_line": 666,
+      "end_line": 699,
+      "fan_in": 1,
+      "fan_out": 0,
+      "status": "live"
+    },
+    {
+      "id": "cJSON.c:utf16_literal_to_utf8",
+      "name": "utf16_literal_to_utf8",
+      "file": "cJSON.c",
+      "is_static": true,
+      "complexity": 17,
+      "start_line": 703,
+      "end_line": 821,
+      "fan_in": 1,
+      "fan_out": 1,
+      "status": "live"
+    },
+    {
+      "id": "cJSON.c:parse_string",
+      "name": "parse_string",
+      "file": "cJSON.c",
+      "is_static": true,
+      "complexity": 24,
+      "start_line": 824,
+      "end_line": 951,
+      "fan_in": 2,
+      "fan_out": 1,
+      "status": "live"
+    },
+    {
+      "id": "cJSON.c:print_string_ptr",
+      "name": "print_string_ptr",
+      "file": "cJSON.c",
+      "is_static": true,
+      "complexity": 26,
+      "start_line": 954,
+      "end_line": 1073,
+      "fan_in": 2,
+      "fan_out": 1,
+      "status": "live"
+    },
+    {
+      "id": "cJSON.c:print_string",
+      "name": "print_string",
+      "file": "cJSON.c",
+      "is_static": true,
+      "complexity": 1,
+      "start_line": 1076,
+      "end_line": 1079,
+      "fan_in": 1,
+      "fan_out": 1,
+      "status": "live"
+    },
+    {
+      "id": "cJSON.c:buffer_skip_whitespace",
+      "name": "buffer_skip_whitespace",
+      "file": "cJSON.c",
+      "is_static": true,
+      "complexity": 7,
+      "start_line": 1090,
+      "end_line": 1113,
+      "fan_in": 3,
+      "fan_out": 0,
+      "status": "live"
+    },
+    {
+      "id": "cJSON.c:skip_utf8_bom",
+      "name": "skip_utf8_bom",
+      "file": "cJSON.c",
+      "is_static": true,
+      "complexity": 6,
+      "start_line": 1116,
+      "end_line": 1129,
+      "fan_in": 1,
+      "fan_out": 0,
+      "status": "live"
+    },
+    {
+      "id": "cJSON.c:cJSON_ParseWithOpts",
+      "name": "cJSON_ParseWithOpts",
+      "file": "cJSON.c",
+      "is_static": false,
+      "complexity": 2,
+      "start_line": 1131,
+      "end_line": 1144,
+      "fan_in": 1,
+      "fan_out": 1,
+      "status": "live"
+    },
+    {
+      "id": "cJSON.c:cJSON_ParseWithLengthOpts",
+      "name": "cJSON_ParseWithLengthOpts",
+      "file": "cJSON.c",
+      "is_static": false,
+      "complexity": 14,
+      "start_line": 1147,
+      "end_line": 1224,
+      "fan_in": 2,
+      "fan_out": 5,
+      "status": "live"
+    },
+    {
+      "id": "cJSON.c:cJSON_Parse",
+      "name": "cJSON_Parse",
+      "file": "cJSON.c",
+      "is_static": false,
+      "complexity": 1,
+      "start_line": 1227,
+      "end_line": 1230,
+      "fan_in": 0,
+      "fan_out": 1,
+      "status": "public_api"
+    },
+    {
+      "id": "cJSON.c:cJSON_ParseWithLength",
+      "name": "cJSON_ParseWithLength",
+      "file": "cJSON.c",
+      "is_static": false,
+      "complexity": 1,
+      "start_line": 1232,
+      "end_line": 1235,
+      "fan_in": 0,
+      "fan_out": 1,
+      "status": "public_api"
+    },
+    {
+      "id": "cJSON.c:print",
+      "name": "print",
+      "file": "cJSON.c",
+      "is_static": true,
+      "complexity": 8,
+      "start_line": 1239,
+      "end_line": 1304,
+      "fan_in": 2,
+      "fan_out": 2,
+      "status": "live"
+    },
+    {
+      "id": "cJSON.c:cJSON_Print",
+      "name": "cJSON_Print",
+      "file": "cJSON.c",
+      "is_static": false,
+      "complexity": 1,
+      "start_line": 1307,
+      "end_line": 1310,
+      "fan_in": 0,
+      "fan_out": 1,
+      "status": "public_api"
+    },
+    {
+      "id": "cJSON.c:cJSON_PrintUnformatted",
+      "name": "cJSON_PrintUnformatted",
+      "file": "cJSON.c",
+      "is_static": false,
+      "complexity": 1,
+      "start_line": 1312,
+      "end_line": 1315,
+      "fan_in": 0,
+      "fan_out": 1,
+      "status": "public_api"
+    },
+    {
+      "id": "cJSON.c:cJSON_PrintBuffered",
+      "name": "cJSON_PrintBuffered",
+      "file": "cJSON.c",
+      "is_static": false,
+      "complexity": 4,
+      "start_line": 1317,
+      "end_line": 1346,
+      "fan_in": 0,
+      "fan_out": 1,
+      "status": "public_api"
+    },
+    {
+      "id": "cJSON.c:cJSON_PrintPreallocated",
+      "name": "cJSON_PrintPreallocated",
+      "file": "cJSON.c",
+      "is_static": false,
+      "complexity": 3,
+      "start_line": 1348,
+      "end_line": 1365,
+      "fan_in": 0,
+      "fan_out": 1,
+      "status": "public_api"
+    },
+    {
+      "id": "cJSON.c:parse_value",
+      "name": "parse_value",
+      "file": "cJSON.c",
+      "is_static": true,
+      "complexity": 19,
+      "start_line": 1368,
+      "end_line": 1420,
+      "fan_in": 3,
+      "fan_out": 4,
+      "status": "live"
+    },
+    {
+      "id": "cJSON.c:print_value",
+      "name": "print_value",
+      "file": "cJSON.c",
+      "is_static": true,
+      "complexity": 16,
+      "start_line": 1423,
+      "end_line": 1494,
+      "fan_in": 5,
+      "fan_out": 5,
+      "status": "live"
+    },
+    {
+      "id": "cJSON.c:parse_array",
+      "name": "parse_array",
+      "file": "cJSON.c",
+      "is_static": true,
+      "complexity": 15,
+      "start_line": 1497,
+      "end_line": 1592,
+      "fan_in": 1,
+      "fan_out": 4,
+      "status": "live"
+    },
+    {
+      "id": "cJSON.c:print_array",
+      "name": "print_array",
+      "file": "cJSON.c",
+      "is_static": true,
+      "complexity": 11,
+      "start_line": 1595,
+      "end_line": 1659,
+      "fan_in": 1,
+      "fan_out": 3,
+      "status": "live"
+    },
+    {
+      "id": "cJSON.c:parse_object",
+      "name": "parse_object",
+      "file": "cJSON.c",
+      "is_static": true,
+      "complexity": 20,
+      "start_line": 1662,
+      "end_line": 1777,
+      "fan_in": 1,
+      "fan_out": 5,
+      "status": "live"
+    },
+    {
+      "id": "cJSON.c:print_object",
+      "name": "print_object",
+      "file": "cJSON.c",
+      "is_static": true,
+      "complexity": 24,
+      "start_line": 1780,
+      "end_line": 1896,
+      "fan_in": 1,
+      "fan_out": 4,
+      "status": "live"
+    },
+    {
+      "id": "cJSON.c:cJSON_GetArraySize",
+      "name": "cJSON_GetArraySize",
+      "file": "cJSON.c",
+      "is_static": false,
+      "complexity": 3,
+      "start_line": 1899,
+      "end_line": 1920,
+      "fan_in": 0,
+      "fan_out": 0,
+      "status": "public_api"
+    },
+    {
+      "id": "cJSON.c:get_array_item",
+      "name": "get_array_item",
+      "file": "cJSON.c",
+      "is_static": true,
+      "complexity": 4,
+      "start_line": 1922,
+      "end_line": 1939,
+      "fan_in": 4,
+      "fan_out": 0,
+      "status": "live"
+    },
+    {
+      "id": "cJSON.c:cJSON_GetArrayItem",
+      "name": "cJSON_GetArrayItem",
+      "file": "cJSON.c",
+      "is_static": false,
+      "complexity": 2,
+      "start_line": 1941,
+      "end_line": 1949,
+      "fan_in": 0,
+      "fan_out": 1,
+      "status": "public_api"
+    },
+    {
+      "id": "cJSON.c:get_object_item",
+      "name": "get_object_item",
+      "file": "cJSON.c",
+      "is_static": true,
+      "complexity": 11,
+      "start_line": 1951,
+      "end_line": 1981,
+      "fan_in": 4,
+      "fan_out": 1,
+      "status": "live"
+    },
+    {
+      "id": "cJSON.c:cJSON_GetObjectItem",
+      "name": "cJSON_GetObjectItem",
+      "file": "cJSON.c",
+      "is_static": false,
+      "complexity": 1,
+      "start_line": 1983,
+      "end_line": 1986,
+      "fan_in": 3,
+      "fan_out": 1,
+      "status": "live"
+    },
+    {
+      "id": "cJSON.c:cJSON_GetObjectItemCaseSensitive",
+      "name": "cJSON_GetObjectItemCaseSensitive",
+      "file": "cJSON.c",
+      "is_static": false,
+      "complexity": 1,
+      "start_line": 1988,
+      "end_line": 1991,
+      "fan_in": 2,
+      "fan_out": 1,
+      "status": "live"
+    },
+    {
+      "id": "cJSON.c:cJSON_HasObjectItem",
+      "name": "cJSON_HasObjectItem",
+      "file": "cJSON.c",
+      "is_static": false,
+      "complexity": 2,
+      "start_line": 1993,
+      "end_line": 1996,
+      "fan_in": 0,
+      "fan_out": 1,
+      "status": "public_api"
+    },
+    {
+      "id": "cJSON.c:suffix_object",
+      "name": "suffix_object",
+      "file": "cJSON.c",
+      "is_static": true,
+      "complexity": 1,
+      "start_line": 1999,
+      "end_line": 2003,
+      "fan_in": 5,
+      "fan_out": 0,
+      "status": "live"
+    },
+    {
+      "id": "cJSON.c:create_reference",
+      "name": "create_reference",
+      "file": "cJSON.c",
+      "is_static": true,
+      "complexity": 3,
+      "start_line": 2006,
+      "end_line": 2025,
+      "fan_in": 2,
+      "fan_out": 1,
+      "status": "live"
+    },
+    {
+      "id": "cJSON.c:add_item_to_array",
+      "name": "add_item_to_array",
+      "file": "cJSON.c",
+      "is_static": true,
+      "complexity": 6,
+      "start_line": 2027,
+      "end_line": 2058,
+      "fan_in": 4,
+      "fan_out": 1,
+      "status": "live"
+    },
+    {
+      "id": "cJSON.c:cJSON_AddItemToArray",
+      "name": "cJSON_AddItemToArray",
+      "file": "cJSON.c",
+      "is_static": false,
+      "complexity": 1,
+      "start_line": 2061,
+      "end_line": 2064,
+      "fan_in": 3,
+      "fan_out": 1,
+      "status": "live"
+    },
+    {
+      "id": "cJSON.c:cast_away_const",
+      "name": "cast_away_const",
+      "file": "cJSON.c",
+      "is_static": true,
+      "complexity": 1,
+      "start_line": 2073,
+      "end_line": 2076,
+      "fan_in": 4,
+      "fan_out": 0,
+      "status": "live"
+    },
+    {
+      "id": "cJSON.c:add_item_to_object",
+      "name": "add_item_to_object",
+      "file": "cJSON.c",
+      "is_static": true,
+      "complexity": 9,
+      "start_line": 2082,
+      "end_line": 2117,
+      "fan_in": 12,
+      "fan_out": 3,
+      "status": "live"
+    },
+    {
+      "id": "cJSON.c:cJSON_AddItemToObject",
+      "name": "cJSON_AddItemToObject",
+      "file": "cJSON.c",
+      "is_static": false,
+      "complexity": 1,
+      "start_line": 2119,
+      "end_line": 2122,
+      "fan_in": 4,
+      "fan_out": 1,
+      "status": "live"
+    },
+    {
+      "id": "cJSON.c:cJSON_AddItemToObjectCS",
+      "name": "cJSON_AddItemToObjectCS",
+      "file": "cJSON.c",
+      "is_static": false,
+      "complexity": 1,
+      "start_line": 2125,
+      "end_line": 2128,
+      "fan_in": 0,
+      "fan_out": 1,
+      "status": "public_api"
+    },
+    {
+      "id": "cJSON.c:cJSON_AddItemReferenceToArray",
+      "name": "cJSON_AddItemReferenceToArray",
+      "file": "cJSON.c",
+      "is_static": false,
+      "complexity": 2,
+      "start_line": 2130,
+      "end_line": 2138,
+      "fan_in": 0,
+      "fan_out": 2,
+      "status": "public_api"
+    },
+    {
+      "id": "cJSON.c:cJSON_AddItemReferenceToObject",
+      "name": "cJSON_AddItemReferenceToObject",
+      "file": "cJSON.c",
+      "is_static": false,
+      "complexity": 3,
+      "start_line": 2140,
+      "end_line": 2148,
+      "fan_in": 0,
+      "fan_out": 2,
+      "status": "public_api"
+    },
+    {
+      "id": "cJSON.c:cJSON_AddNullToObject",
+      "name": "cJSON_AddNullToObject",
+      "file": "cJSON.c",
+      "is_static": false,
+      "complexity": 2,
+      "start_line": 2150,
+      "end_line": 2160,
+      "fan_in": 0,
+      "fan_out": 3,
+      "status": "public_api"
+    },
+    {
+      "id": "cJSON.c:cJSON_AddTrueToObject",
+      "name": "cJSON_AddTrueToObject",
+      "file": "cJSON.c",
+      "is_static": false,
+      "complexity": 2,
+      "start_line": 2162,
+      "end_line": 2172,
+      "fan_in": 0,
+      "fan_out": 3,
+      "status": "public_api"
+    },
+    {
+      "id": "cJSON.c:cJSON_AddFalseToObject",
+      "name": "cJSON_AddFalseToObject",
+      "file": "cJSON.c",
+      "is_static": false,
+      "complexity": 2,
+      "start_line": 2174,
+      "end_line": 2184,
+      "fan_in": 0,
+      "fan_out": 3,
+      "status": "public_api"
+    },
+    {
+      "id": "cJSON.c:cJSON_AddBoolToObject",
+      "name": "cJSON_AddBoolToObject",
+      "file": "cJSON.c",
+      "is_static": false,
+      "complexity": 2,
+      "start_line": 2186,
+      "end_line": 2196,
+      "fan_in": 0,
+      "fan_out": 3,
+      "status": "public_api"
+    },
+    {
+      "id": "cJSON.c:cJSON_AddNumberToObject",
+      "name": "cJSON_AddNumberToObject",
+      "file": "cJSON.c",
+      "is_static": false,
+      "complexity": 2,
+      "start_line": 2198,
+      "end_line": 2208,
+      "fan_in": 0,
+      "fan_out": 3,
+      "status": "public_api"
+    },
+    {
+      "id": "cJSON.c:cJSON_AddStringToObject",
+      "name": "cJSON_AddStringToObject",
+      "file": "cJSON.c",
+      "is_static": false,
+      "complexity": 2,
+      "start_line": 2210,
+      "end_line": 2220,
+      "fan_in": 0,
+      "fan_out": 3,
+      "status": "public_api"
+    },
+    {
+      "id": "cJSON.c:cJSON_AddRawToObject",
+      "name": "cJSON_AddRawToObject",
+      "file": "cJSON.c",
+      "is_static": false,
+      "complexity": 2,
+      "start_line": 2222,
+      "end_line": 2232,
+      "fan_in": 0,
+      "fan_out": 3,
+      "status": "public_api"
+    },
+    {
+      "id": "cJSON.c:cJSON_AddObjectToObject",
+      "name": "cJSON_AddObjectToObject",
+      "file": "cJSON.c",
+      "is_static": false,
+      "complexity": 2,
+      "start_line": 2234,
+      "end_line": 2244,
+      "fan_in": 0,
+      "fan_out": 3,
+      "status": "public_api"
+    },
+    {
+      "id": "cJSON.c:cJSON_AddArrayToObject",
+      "name": "cJSON_AddArrayToObject",
+      "file": "cJSON.c",
+      "is_static": false,
+      "complexity": 2,
+      "start_line": 2246,
+      "end_line": 2256,
+      "fan_in": 0,
+      "fan_out": 3,
+      "status": "public_api"
+    },
+    {
+      "id": "cJSON.c:cJSON_DetachItemViaPointer",
+      "name": "cJSON_DetachItemViaPointer",
+      "file": "cJSON.c",
+      "is_static": false,
+      "complexity": 9,
+      "start_line": 2258,
+      "end_line": 2292,
+      "fan_in": 3,
+      "fan_out": 0,
+      "status": "live"
+    },
+    {
+      "id": "cJSON.c:cJSON_DetachItemFromArray",
+      "name": "cJSON_DetachItemFromArray",
+      "file": "cJSON.c",
+      "is_static": false,
+      "complexity": 2,
+      "start_line": 2294,
+      "end_line": 2302,
+      "fan_in": 1,
+      "fan_out": 2,
+      "status": "live"
+    },
+    {
+      "id": "cJSON.c:cJSON_DeleteItemFromArray",
+      "name": "cJSON_DeleteItemFromArray",
+      "file": "cJSON.c",
+      "is_static": false,
+      "complexity": 1,
+      "start_line": 2304,
+      "end_line": 2307,
+      "fan_in": 0,
+      "fan_out": 2,
+      "status": "public_api"
+    },
+    {
+      "id": "cJSON.c:cJSON_DetachItemFromObject",
+      "name": "cJSON_DetachItemFromObject",
+      "file": "cJSON.c",
+      "is_static": false,
+      "complexity": 1,
+      "start_line": 2309,
+      "end_line": 2314,
+      "fan_in": 3,
+      "fan_out": 2,
+      "status": "live"
+    },
+    {
+      "id": "cJSON.c:cJSON_DetachItemFromObjectCaseSensitive",
+      "name": "cJSON_DetachItemFromObjectCaseSensitive",
+      "file": "cJSON.c",
+      "is_static": false,
+      "complexity": 1,
+      "start_line": 2316,
+      "end_line": 2321,
+      "fan_in": 2,
+      "fan_out": 2,
+      "status": "live"
+    },
+    {
+      "id": "cJSON.c:cJSON_DeleteItemFromObject",
+      "name": "cJSON_DeleteItemFromObject",
+      "file": "cJSON.c",
+      "is_static": false,
+      "complexity": 1,
+      "start_line": 2323,
+      "end_line": 2326,
+      "fan_in": 2,
+      "fan_out": 2,
+      "status": "live"
+    },
+    {
+      "id": "cJSON.c:cJSON_DeleteItemFromObjectCaseSensitive",
+      "name": "cJSON_DeleteItemFromObjectCaseSensitive",
+      "file": "cJSON.c",
+      "is_static": false,
+      "complexity": 1,
+      "start_line": 2328,
+      "end_line": 2331,
+      "fan_in": 2,
+      "fan_out": 2,
+      "status": "live"
+    },
+    {
+      "id": "cJSON.c:cJSON_InsertItemInArray",
+      "name": "cJSON_InsertItemInArray",
+      "file": "cJSON.c",
+      "is_static": false,
+      "complexity": 7,
+      "start_line": 2334,
+      "end_line": 2366,
+      "fan_in": 0,
+      "fan_out": 2,
+      "status": "public_api"
+    },
+    {
+      "id": "cJSON.c:cJSON_ReplaceItemViaPointer",
+      "name": "cJSON_ReplaceItemViaPointer",
+      "file": "cJSON.c",
+      "is_static": false,
+      "complexity": 11,
+      "start_line": 2368,
+      "end_line": 2415,
+      "fan_in": 2,
+      "fan_out": 1,
+      "status": "live"
+    },
+    {
+      "id": "cJSON.c:cJSON_ReplaceItemInArray",
+      "name": "cJSON_ReplaceItemInArray",
+      "file": "cJSON.c",
+      "is_static": false,
+      "complexity": 2,
+      "start_line": 2417,
+      "end_line": 2425,
+      "fan_in": 0,
+      "fan_out": 2,
+      "status": "public_api"
+    },
+    {
+      "id": "cJSON.c:replace_item_in_object",
+      "name": "replace_item_in_object",
+      "file": "cJSON.c",
+      "is_static": true,
+      "complexity": 6,
+      "start_line": 2427,
+      "end_line": 2448,
+      "fan_in": 2,
+      "fan_out": 4,
+      "status": "live"
+    },
+    {
+      "id": "cJSON.c:cJSON_ReplaceItemInObject",
+      "name": "cJSON_ReplaceItemInObject",
+      "file": "cJSON.c",
+      "is_static": false,
+      "complexity": 1,
+      "start_line": 2450,
+      "end_line": 2453,
+      "fan_in": 0,
+      "fan_out": 1,
+      "status": "public_api"
+    },
+    {
+      "id": "cJSON.c:cJSON_ReplaceItemInObjectCaseSensitive",
+      "name": "cJSON_ReplaceItemInObjectCaseSensitive",
+      "file": "cJSON.c",
+      "is_static": false,
+      "complexity": 1,
+      "start_line": 2455,
+      "end_line": 2458,
+      "fan_in": 0,
+      "fan_out": 1,
+      "status": "public_api"
+    },
+    {
+      "id": "cJSON.c:cJSON_CreateNull",
+      "name": "cJSON_CreateNull",
+      "file": "cJSON.c",
+      "is_static": false,
+      "complexity": 2,
+      "start_line": 2461,
+      "end_line": 2470,
+      "fan_in": 2,
+      "fan_out": 1,
+      "status": "live"
+    },
+    {
+      "id": "cJSON.c:cJSON_CreateTrue",
+      "name": "cJSON_CreateTrue",
+      "file": "cJSON.c",
+      "is_static": false,
+      "complexity": 2,
+      "start_line": 2472,
+      "end_line": 2481,
+      "fan_in": 1,
+      "fan_out": 1,
+      "status": "live"
+    },
+    {
+      "id": "cJSON.c:cJSON_CreateFalse",
+      "name": "cJSON_CreateFalse",
+      "file": "cJSON.c",
+      "is_static": false,
+      "complexity": 2,
+      "start_line": 2483,
+      "end_line": 2492,
+      "fan_in": 1,
+      "fan_out": 1,
+      "status": "live"
+    },
+    {
+      "id": "cJSON.c:cJSON_CreateBool",
+      "name": "cJSON_CreateBool",
+      "file": "cJSON.c",
+      "is_static": false,
+      "complexity": 3,
+      "start_line": 2494,
+      "end_line": 2503,
+      "fan_in": 1,
+      "fan_out": 1,
+      "status": "live"
+    },
+    {
+      "id": "cJSON.c:cJSON_CreateNumber",
+      "name": "cJSON_CreateNumber",
+      "file": "cJSON.c",
+      "is_static": false,
+      "complexity": 4,
+      "start_line": 2505,
+      "end_line": 2529,
+      "fan_in": 4,
+      "fan_out": 1,
+      "status": "live"
+    },
+    {
+      "id": "cJSON.c:cJSON_CreateString",
+      "name": "cJSON_CreateString",
+      "file": "cJSON.c",
+      "is_static": false,
+      "complexity": 3,
+      "start_line": 2531,
+      "end_line": 2546,
+      "fan_in": 3,
+      "fan_out": 3,
+      "status": "live"
+    },
+    {
+      "id": "cJSON.c:cJSON_CreateStringReference",
+      "name": "cJSON_CreateStringReference",
+      "file": "cJSON.c",
+      "is_static": false,
+      "complexity": 2,
+      "start_line": 2548,
+      "end_line": 2558,
+      "fan_in": 0,
+      "fan_out": 2,
+      "status": "public_api"
+    },
+    {
+      "id": "cJSON.c:cJSON_CreateObjectReference",
+      "name": "cJSON_CreateObjectReference",
+      "file": "cJSON.c",
+      "is_static": false,
+      "complexity": 2,
+      "start_line": 2560,
+      "end_line": 2569,
+      "fan_in": 0,
+      "fan_out": 2,
+      "status": "public_api"
+    },
+    {
+      "id": "cJSON.c:cJSON_CreateArrayReference",
+      "name": "cJSON_CreateArrayReference",
+      "file": "cJSON.c",
+      "is_static": false,
+      "complexity": 2,
+      "start_line": 2571,
+      "end_line": 2579,
+      "fan_in": 0,
+      "fan_out": 2,
+      "status": "public_api"
+    },
+    {
+      "id": "cJSON.c:cJSON_CreateRaw",
+      "name": "cJSON_CreateRaw",
+      "file": "cJSON.c",
+      "is_static": false,
+      "complexity": 3,
+      "start_line": 2581,
+      "end_line": 2596,
+      "fan_in": 1,
+      "fan_out": 3,
+      "status": "live"
+    },
+    {
+      "id": "cJSON.c:cJSON_CreateArray",
+      "name": "cJSON_CreateArray",
+      "file": "cJSON.c",
+      "is_static": false,
+      "complexity": 2,
+      "start_line": 2598,
+      "end_line": 2607,
+      "fan_in": 7,
+      "fan_out": 1,
+      "status": "live"
+    },
+    {
+      "id": "cJSON.c:cJSON_CreateObject",
+      "name": "cJSON_CreateObject",
+      "file": "cJSON.c",
+      "is_static": false,
+      "complexity": 2,
+      "start_line": 2609,
+      "end_line": 2618,
+      "fan_in": 4,
+      "fan_out": 1,
+      "status": "live"
+    },
+    {
+      "id": "cJSON.c:cJSON_CreateIntArray",
+      "name": "cJSON_CreateIntArray",
+      "file": "cJSON.c",
+      "is_static": false,
+      "complexity": 9,
+      "start_line": 2621,
+      "end_line": 2659,
+      "fan_in": 0,
+      "fan_out": 4,
+      "status": "public_api"
+    },
+    {
+      "id": "cJSON.c:cJSON_CreateFloatArray",
+      "name": "cJSON_CreateFloatArray",
+      "file": "cJSON.c",
+      "is_static": false,
+      "complexity": 9,
+      "start_line": 2661,
+      "end_line": 2699,
+      "fan_in": 0,
+      "fan_out": 4,
+      "status": "public_api"
+    },
+    {
+      "id": "cJSON.c:cJSON_CreateDoubleArray",
+      "name": "cJSON_CreateDoubleArray",
+      "file": "cJSON.c",
+      "is_static": false,
+      "complexity": 9,
+      "start_line": 2701,
+      "end_line": 2739,
+      "fan_in": 0,
+      "fan_out": 4,
+      "status": "public_api"
+    },
+    {
+      "id": "cJSON.c:cJSON_CreateStringArray",
+      "name": "cJSON_CreateStringArray",
+      "file": "cJSON.c",
+      "is_static": false,
+      "complexity": 9,
+      "start_line": 2741,
+      "end_line": 2779,
+      "fan_in": 0,
+      "fan_out": 4,
+      "status": "public_api"
+    },
+    {
+      "id": "cJSON.c:cJSON_Duplicate",
+      "name": "cJSON_Duplicate",
+      "file": "cJSON.c",
+      "is_static": false,
+      "complexity": 1,
+      "start_line": 2784,
+      "end_line": 2787,
+      "fan_in": 4,
+      "fan_out": 1,
+      "status": "live"
+    },
+    {
+      "id": "cJSON.c:cJSON_Duplicate_rec",
+      "name": "cJSON_Duplicate_rec",
+      "file": "cJSON.c",
+      "is_static": false,
+      "complexity": 16,
+      "start_line": 2789,
+      "end_line": 2873,
+      "fan_in": 2,
+      "fan_out": 4,
+      "status": "live"
+    },
+    {
+      "id": "cJSON.c:skip_oneline_comment",
+      "name": "skip_oneline_comment",
+      "file": "cJSON.c",
+      "is_static": true,
+      "complexity": 3,
+      "start_line": 2875,
+      "end_line": 2886,
+      "fan_in": 1,
+      "fan_out": 0,
+      "status": "live"
+    },
+    {
+      "id": "cJSON.c:skip_multiline_comment",
+      "name": "skip_multiline_comment",
+      "file": "cJSON.c",
+      "is_static": true,
+      "complexity": 4,
+      "start_line": 2888,
+      "end_line": 2900,
+      "fan_in": 1,
+      "fan_out": 0,
+      "status": "live"
+    },
+    {
+      "id": "cJSON.c:minify_string",
+      "name": "minify_string",
+      "file": "cJSON.c",
+      "is_static": true,
+      "complexity": 5,
+      "start_line": 2902,
+      "end_line": 2922,
+      "fan_in": 1,
+      "fan_out": 0,
+      "status": "live"
+    },
+    {
+      "id": "cJSON.c:cJSON_Minify",
+      "name": "cJSON_Minify",
+      "file": "cJSON.c",
+      "is_static": false,
+      "complexity": 11,
+      "start_line": 2924,
+      "end_line": 2970,
+      "fan_in": 0,
+      "fan_out": 3,
+      "status": "public_api"
+    },
+    {
+      "id": "cJSON.c:cJSON_IsInvalid",
+      "name": "cJSON_IsInvalid",
+      "file": "cJSON.c",
+      "is_static": false,
+      "complexity": 2,
+      "start_line": 2972,
+      "end_line": 2980,
+      "fan_in": 0,
+      "fan_out": 0,
+      "status": "public_api"
+    },
+    {
+      "id": "cJSON.c:cJSON_IsFalse",
+      "name": "cJSON_IsFalse",
+      "file": "cJSON.c",
+      "is_static": false,
+      "complexity": 2,
+      "start_line": 2982,
+      "end_line": 2990,
+      "fan_in": 0,
+      "fan_out": 0,
+      "status": "public_api"
+    },
+    {
+      "id": "cJSON.c:cJSON_IsTrue",
+      "name": "cJSON_IsTrue",
+      "file": "cJSON.c",
+      "is_static": false,
+      "complexity": 2,
+      "start_line": 2992,
+      "end_line": 3000,
+      "fan_in": 0,
+      "fan_out": 0,
+      "status": "public_api"
+    },
+    {
+      "id": "cJSON.c:cJSON_IsBool",
+      "name": "cJSON_IsBool",
+      "file": "cJSON.c",
+      "is_static": false,
+      "complexity": 2,
+      "start_line": 3003,
+      "end_line": 3011,
+      "fan_in": 0,
+      "fan_out": 0,
+      "status": "public_api"
+    },
+    {
+      "id": "cJSON.c:cJSON_IsNull",
+      "name": "cJSON_IsNull",
+      "file": "cJSON.c",
+      "is_static": false,
+      "complexity": 2,
+      "start_line": 3012,
+      "end_line": 3020,
+      "fan_in": 1,
+      "fan_out": 0,
+      "status": "live"
+    },
+    {
+      "id": "cJSON.c:cJSON_IsNumber",
+      "name": "cJSON_IsNumber",
+      "file": "cJSON.c",
+      "is_static": false,
+      "complexity": 2,
+      "start_line": 3022,
+      "end_line": 3030,
+      "fan_in": 1,
+      "fan_out": 0,
+      "status": "live"
+    },
+    {
+      "id": "cJSON.c:cJSON_IsString",
+      "name": "cJSON_IsString",
+      "file": "cJSON.c",
+      "is_static": false,
+      "complexity": 2,
+      "start_line": 3032,
+      "end_line": 3040,
+      "fan_in": 3,
+      "fan_out": 0,
+      "status": "live"
+    },
+    {
+      "id": "cJSON.c:cJSON_IsArray",
+      "name": "cJSON_IsArray",
+      "file": "cJSON.c",
+      "is_static": false,
+      "complexity": 2,
+      "start_line": 3042,
+      "end_line": 3050,
+      "fan_in": 6,
+      "fan_out": 0,
+      "status": "live"
+    },
+    {
+      "id": "cJSON.c:cJSON_IsObject",
+      "name": "cJSON_IsObject",
+      "file": "cJSON.c",
+      "is_static": false,
+      "complexity": 2,
+      "start_line": 3052,
+      "end_line": 3060,
+      "fan_in": 6,
+      "fan_out": 0,
+      "status": "live"
+    },
+    {
+      "id": "cJSON.c:cJSON_IsRaw",
+      "name": "cJSON_IsRaw",
+      "file": "cJSON.c",
+      "is_static": false,
+      "complexity": 2,
+      "start_line": 3062,
+      "end_line": 3070,
+      "fan_in": 0,
+      "fan_out": 0,
+      "status": "public_api"
+    },
+    {
+      "id": "cJSON.c:cJSON_Compare",
+      "name": "cJSON_Compare",
+      "file": "cJSON.c",
+      "is_static": false,
+      "complexity": 33,
+      "start_line": 3072,
+      "end_line": 3195,
+      "fan_in": 1,
+      "fan_out": 3,
+      "status": "live"
+    },
+    {
+      "id": "cJSON.c:cJSON_malloc",
+      "name": "cJSON_malloc",
+      "file": "cJSON.c",
+      "is_static": false,
+      "complexity": 1,
+      "start_line": 3197,
+      "end_line": 3200,
+      "fan_in": 4,
+      "fan_out": 0,
+      "status": "live"
+    },
+    {
+      "id": "cJSON.c:cJSON_free",
+      "name": "cJSON_free",
+      "file": "cJSON.c",
+      "is_static": false,
+      "complexity": 1,
+      "start_line": 3202,
+      "end_line": 3206,
+      "fan_in": 8,
+      "fan_out": 0,
+      "status": "live"
+    },
+    {
+      "id": "cJSON_Utils.c:cJSONUtils_strdup",
+      "name": "cJSONUtils_strdup",
+      "file": "cJSON_Utils.c",
+      "is_static": true,
+      "complexity": 2,
+      "start_line": 66,
+      "end_line": 80,
+      "fan_in": 3,
+      "fan_out": 1,
+      "status": "live"
+    },
+    {
+      "id": "cJSON_Utils.c:compare_strings",
+      "name": "compare_strings",
+      "file": "cJSON_Utils.c",
+      "is_static": true,
+      "complexity": 7,
+      "start_line": 83,
+      "end_line": 109,
+      "fan_in": 3,
+      "fan_out": 0,
+      "status": "live"
+    },
+    {
+      "id": "cJSON_Utils.c:compare_double",
+      "name": "compare_double",
+      "file": "cJSON_Utils.c",
+      "is_static": true,
+      "complexity": 2,
+      "start_line": 112,
+      "end_line": 116,
+      "fan_in": 2,
+      "fan_out": 0,
+      "status": "live"
+    },
+    {
+      "id": "cJSON_Utils.c:compare_pointers",
+      "name": "compare_pointers",
+      "file": "cJSON_Utils.c",
+      "is_static": true,
+      "complexity": 17,
+      "start_line": 120,
+      "end_line": 154,
+      "fan_in": 1,
+      "fan_out": 0,
+      "status": "live"
+    },
+    {
+      "id": "cJSON_Utils.c:pointer_encoded_length",
+      "name": "pointer_encoded_length",
+      "file": "cJSON_Utils.c",
+      "is_static": true,
+      "complexity": 4,
+      "start_line": 157,
+      "end_line": 170,
+      "fan_in": 3,
+      "fan_out": 0,
+      "status": "live"
+    },
+    {
+      "id": "cJSON_Utils.c:encode_string_as_pointer",
+      "name": "encode_string_as_pointer",
+      "file": "cJSON_Utils.c",
+      "is_static": true,
+      "complexity": 4,
+      "start_line": 173,
+      "end_line": 196,
+      "fan_in": 3,
+      "fan_out": 0,
+      "status": "live"
+    },
+    {
+      "id": "cJSON_Utils.c:cJSONUtils_FindPointerFromObjectTo",
+      "name": "cJSONUtils_FindPointerFromObjectTo",
+      "file": "cJSON_Utils.c",
+      "is_static": false,
+      "complexity": 9,
+      "start_line": 198,
+      "end_line": 259,
+      "fan_in": 1,
+      "fan_out": 8,
+      "status": "live"
+    },
+    {
+      "id": "cJSON_Utils.c:get_array_item",
+      "name": "get_array_item",
+      "file": "cJSON_Utils.c",
+      "is_static": true,
+      "complexity": 4,
+      "start_line": 262,
+      "end_line": 272,
+      "fan_in": 1,
+      "fan_out": 0,
+      "status": "live"
+    },
+    {
+      "id": "cJSON_Utils.c:decode_array_index_from_pointer",
+      "name": "decode_array_index_from_pointer",
+      "file": "cJSON_Utils.c",
+      "is_static": true,
+      "complexity": 8,
+      "start_line": 274,
+      "end_line": 299,
+      "fan_in": 3,
+      "fan_out": 0,
+      "status": "live"
+    },
+    {
+      "id": "cJSON_Utils.c:get_item_from_pointer",
+      "name": "get_item_from_pointer",
+      "file": "cJSON_Utils.c",
+      "is_static": true,
+      "complexity": 11,
+      "start_line": 301,
+      "end_line": 346,
+      "fan_in": 4,
+      "fan_out": 5,
+      "status": "live"
+    },
+    {
+      "id": "cJSON_Utils.c:cJSONUtils_GetPointer",
+      "name": "cJSONUtils_GetPointer",
+      "file": "cJSON_Utils.c",
+      "is_static": false,
+      "complexity": 1,
+      "start_line": 348,
+      "end_line": 351,
+      "fan_in": 0,
+      "fan_out": 1,
+      "status": "public_api"
+    },
+    {
+      "id": "cJSON_Utils.c:cJSONUtils_GetPointerCaseSensitive",
+      "name": "cJSONUtils_GetPointerCaseSensitive",
+      "file": "cJSON_Utils.c",
+      "is_static": false,
+      "complexity": 1,
+      "start_line": 353,
+      "end_line": 356,
+      "fan_in": 0,
+      "fan_out": 1,
+      "status": "public_api"
+    },
+    {
+      "id": "cJSON_Utils.c:decode_pointer_inplace",
+      "name": "decode_pointer_inplace",
+      "file": "cJSON_Utils.c",
+      "is_static": true,
+      "complexity": 6,
+      "start_line": 359,
+      "end_line": 390,
+      "fan_in": 2,
+      "fan_out": 0,
+      "status": "live"
+    },
+    {
+      "id": "cJSON_Utils.c:detach_item_from_array",
+      "name": "detach_item_from_array",
+      "file": "cJSON_Utils.c",
+      "is_static": true,
+      "complexity": 8,
+      "start_line": 393,
+      "end_line": 427,
+      "fan_in": 1,
+      "fan_out": 0,
+      "status": "live"
+    },
+    {
+      "id": "cJSON_Utils.c:detach_path",
+      "name": "detach_path",
+      "file": "cJSON_Utils.c",
+      "is_static": true,
+      "complexity": 7,
+      "start_line": 430,
+      "end_line": 481,
+      "fan_in": 1,
+      "fan_out": 9,
+      "status": "live"
+    },
+    {
+      "id": "cJSON_Utils.c:sort_list",
+      "name": "sort_list",
+      "file": "cJSON_Utils.c",
+      "is_static": true,
+      "complexity": 21,
+      "start_line": 484,
+      "end_line": 593,
+      "fan_in": 2,
+      "fan_out": 2,
+      "status": "live"
+    },
+    {
+      "id": "cJSON_Utils.c:sort_object",
+      "name": "sort_object",
+      "file": "cJSON_Utils.c",
+      "is_static": true,
+      "complexity": 2,
+      "start_line": 595,
+      "end_line": 602,
+      "fan_in": 5,
+      "fan_out": 1,
+      "status": "live"
+    },
+    {
+      "id": "cJSON_Utils.c:compare_json",
+      "name": "compare_json",
+      "file": "cJSON_Utils.c",
+      "is_static": true,
+      "complexity": 22,
+      "start_line": 604,
+      "end_line": 690,
+      "fan_in": 3,
+      "fan_out": 4,
+      "status": "live"
+    },
+    {
+      "id": "cJSON_Utils.c:insert_item_in_array",
+      "name": "insert_item_in_array",
+      "file": "cJSON_Utils.c",
+      "is_static": true,
+      "complexity": 6,
+      "start_line": 693,
+      "end_line": 728,
+      "fan_in": 1,
+      "fan_out": 1,
+      "status": "live"
+    },
+    {
+      "id": "cJSON_Utils.c:get_object_item",
+      "name": "get_object_item",
+      "file": "cJSON_Utils.c",
+      "is_static": true,
+      "complexity": 2,
+      "start_line": 730,
+      "end_line": 738,
+      "fan_in": 2,
+      "fan_out": 2,
+      "status": "live"
+    },
+    {
+      "id": "cJSON_Utils.c:decode_patch_operation",
+      "name": "decode_patch_operation",
+      "file": "cJSON_Utils.c",
+      "is_static": true,
+      "complexity": 8,
+      "start_line": 742,
+      "end_line": 781,
+      "fan_in": 1,
+      "fan_out": 2,
+      "status": "live"
+    },
+    {
+      "id": "cJSON_Utils.c:overwrite_item",
+      "name": "overwrite_item",
+      "file": "cJSON_Utils.c",
+      "is_static": true,
+      "complexity": 5,
+      "start_line": 784,
+      "end_line": 805,
+      "fan_in": 1,
+      "fan_out": 2,
+      "status": "live"
+    },
+    {
+      "id": "cJSON_Utils.c:apply_patch",
+      "name": "apply_patch",
+      "file": "cJSON_Utils.c",
+      "is_static": true,
+      "complexity": 37,
+      "start_line": 807,
+      "end_line": 1036,
+      "fan_in": 2,
+      "fan_out": 20,
+      "status": "live"
+    },
+    {
+      "id": "cJSON_Utils.c:cJSONUtils_ApplyPatches",
+      "name": "cJSONUtils_ApplyPatches",
+      "file": "cJSON_Utils.c",
+      "is_static": false,
+      "complexity": 5,
+      "start_line": 1038,
+      "end_line": 1065,
+      "fan_in": 0,
+      "fan_out": 2,
+      "status": "public_api"
+    },
+    {
+      "id": "cJSON_Utils.c:cJSONUtils_ApplyPatchesCaseSensitive",
+      "name": "cJSONUtils_ApplyPatchesCaseSensitive",
+      "file": "cJSON_Utils.c",
+      "is_static": false,
+      "complexity": 5,
+      "start_line": 1067,
+      "end_line": 1094,
+      "fan_in": 0,
+      "fan_out": 2,
+      "status": "public_api"
+    },
+    {
+      "id": "cJSON_Utils.c:compose_patch",
+      "name": "compose_patch",
+      "file": "cJSON_Utils.c",
+      "is_static": true,
+      "complexity": 7,
+      "start_line": 1096,
+      "end_line": 1134,
+      "fan_in": 2,
+      "fan_out": 9,
+      "status": "live"
+    },
+    {
+      "id": "cJSON_Utils.c:cJSONUtils_AddPatchToArray",
+      "name": "cJSONUtils_AddPatchToArray",
+      "file": "cJSON_Utils.c",
+      "is_static": false,
+      "complexity": 1,
+      "start_line": 1136,
+      "end_line": 1139,
+      "fan_in": 0,
+      "fan_out": 1,
+      "status": "public_api"
+    },
+    {
+      "id": "cJSON_Utils.c:create_patches",
+      "name": "create_patches",
+      "file": "cJSON_Utils.c",
+      "is_static": true,
+      "complexity": 23,
+      "start_line": 1141,
+      "end_line": 1279,
+      "fan_in": 3,
+      "fan_out": 9,
+      "status": "live"
+    },
+    {
+      "id": "cJSON_Utils.c:cJSONUtils_GeneratePatches",
+      "name": "cJSONUtils_GeneratePatches",
+      "file": "cJSON_Utils.c",
+      "is_static": false,
+      "complexity": 3,
+      "start_line": 1281,
+      "end_line": 1294,
+      "fan_in": 0,
+      "fan_out": 2,
+      "status": "public_api"
+    },
+    {
+      "id": "cJSON_Utils.c:cJSONUtils_GeneratePatchesCaseSensitive",
+      "name": "cJSONUtils_GeneratePatchesCaseSensitive",
+      "file": "cJSON_Utils.c",
+      "is_static": false,
+      "complexity": 3,
+      "start_line": 1296,
+      "end_line": 1309,
+      "fan_in": 0,
+      "fan_out": 2,
+      "status": "public_api"
+    },
+    {
+      "id": "cJSON_Utils.c:cJSONUtils_SortObject",
+      "name": "cJSONUtils_SortObject",
+      "file": "cJSON_Utils.c",
+      "is_static": false,
+      "complexity": 1,
+      "start_line": 1311,
+      "end_line": 1314,
+      "fan_in": 0,
+      "fan_out": 1,
+      "status": "public_api"
+    },
+    {
+      "id": "cJSON_Utils.c:cJSONUtils_SortObjectCaseSensitive",
+      "name": "cJSONUtils_SortObjectCaseSensitive",
+      "file": "cJSON_Utils.c",
+      "is_static": false,
+      "complexity": 1,
+      "start_line": 1316,
+      "end_line": 1319,
+      "fan_in": 0,
+      "fan_out": 1,
+      "status": "public_api"
+    },
+    {
+      "id": "cJSON_Utils.c:merge_patch",
+      "name": "merge_patch",
+      "file": "cJSON_Utils.c",
+      "is_static": true,
+      "complexity": 8,
+      "start_line": 1321,
+      "end_line": 1383,
+      "fan_in": 3,
+      "fan_out": 11,
+      "status": "live"
+    },
+    {
+      "id": "cJSON_Utils.c:cJSONUtils_MergePatch",
+      "name": "cJSONUtils_MergePatch",
+      "file": "cJSON_Utils.c",
+      "is_static": false,
+      "complexity": 1,
+      "start_line": 1385,
+      "end_line": 1388,
+      "fan_in": 0,
+      "fan_out": 1,
+      "status": "public_api"
+    },
+    {
+      "id": "cJSON_Utils.c:cJSONUtils_MergePatchCaseSensitive",
+      "name": "cJSONUtils_MergePatchCaseSensitive",
+      "file": "cJSON_Utils.c",
+      "is_static": false,
+      "complexity": 1,
+      "start_line": 1390,
+      "end_line": 1393,
+      "fan_in": 0,
+      "fan_out": 1,
+      "status": "public_api"
+    },
+    {
+      "id": "cJSON_Utils.c:generate_merge_patch",
+      "name": "generate_merge_patch",
+      "file": "cJSON_Utils.c",
+      "is_static": true,
+      "complexity": 13,
+      "start_line": 1395,
+      "end_line": 1475,
+      "fan_in": 2,
+      "fan_out": 9,
+      "status": "live"
+    },
+    {
+      "id": "cJSON_Utils.c:cJSONUtils_GenerateMergePatch",
+      "name": "cJSONUtils_GenerateMergePatch",
+      "file": "cJSON_Utils.c",
+      "is_static": false,
+      "complexity": 1,
+      "start_line": 1477,
+      "end_line": 1480,
+      "fan_in": 1,
+      "fan_out": 1,
+      "status": "live"
+    },
+    {
+      "id": "cJSON_Utils.c:cJSONUtils_GenerateMergePatchCaseSensitive",
+      "name": "cJSONUtils_GenerateMergePatchCaseSensitive",
+      "file": "cJSON_Utils.c",
+      "is_static": false,
+      "complexity": 1,
+      "start_line": 1482,
+      "end_line": 1485,
+      "fan_in": 0,
+      "fan_out": 1,
+      "status": "public_api"
+    }
+  ],
+  "edges": [
+    {
+      "source": "cJSON.c:cJSON_GetStringValue",
+      "target": "cJSON.c:cJSON_IsString",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_GetNumberValue",
+      "target": "cJSON.c:cJSON_IsNumber",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_Delete",
+      "target": "cJSON.c:cJSON_Delete",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:parse_number",
+      "target": "cJSON.c:get_decimal_point",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_SetValuestring",
+      "target": "cJSON.c:cJSON_strdup",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_SetValuestring",
+      "target": "cJSON.c:cJSON_free",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:print_number",
+      "target": "cJSON.c:compare_double",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:print_number",
+      "target": "cJSON.c:get_decimal_point",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:print_number",
+      "target": "cJSON.c:ensure",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:utf16_literal_to_utf8",
+      "target": "cJSON.c:parse_hex4",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:parse_string",
+      "target": "cJSON.c:utf16_literal_to_utf8",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:print_string_ptr",
+      "target": "cJSON.c:ensure",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:print_string",
+      "target": "cJSON.c:print_string_ptr",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_ParseWithOpts",
+      "target": "cJSON.c:cJSON_ParseWithLengthOpts",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_ParseWithLengthOpts",
+      "target": "cJSON.c:cJSON_Delete",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_ParseWithLengthOpts",
+      "target": "cJSON.c:parse_value",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_ParseWithLengthOpts",
+      "target": "cJSON.c:cJSON_New_Item",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_ParseWithLengthOpts",
+      "target": "cJSON.c:buffer_skip_whitespace",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_ParseWithLengthOpts",
+      "target": "cJSON.c:skip_utf8_bom",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_Parse",
+      "target": "cJSON.c:cJSON_ParseWithOpts",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_ParseWithLength",
+      "target": "cJSON.c:cJSON_ParseWithLengthOpts",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:print",
+      "target": "cJSON.c:update_offset",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:print",
+      "target": "cJSON.c:print_value",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_Print",
+      "target": "cJSON.c:print",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_PrintUnformatted",
+      "target": "cJSON.c:print",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_PrintBuffered",
+      "target": "cJSON.c:print_value",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_PrintPreallocated",
+      "target": "cJSON.c:print_value",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:parse_value",
+      "target": "cJSON.c:parse_string",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:parse_value",
+      "target": "cJSON.c:parse_number",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:parse_value",
+      "target": "cJSON.c:parse_object",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:parse_value",
+      "target": "cJSON.c:parse_array",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:print_value",
+      "target": "cJSON.c:print_string",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:print_value",
+      "target": "cJSON.c:print_number",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:print_value",
+      "target": "cJSON.c:print_array",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:print_value",
+      "target": "cJSON.c:print_object",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:print_value",
+      "target": "cJSON.c:ensure",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:parse_array",
+      "target": "cJSON.c:cJSON_Delete",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:parse_array",
+      "target": "cJSON.c:parse_value",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:parse_array",
+      "target": "cJSON.c:cJSON_New_Item",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:parse_array",
+      "target": "cJSON.c:buffer_skip_whitespace",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:print_array",
+      "target": "cJSON.c:print_value",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:print_array",
+      "target": "cJSON.c:ensure",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:print_array",
+      "target": "cJSON.c:update_offset",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:parse_object",
+      "target": "cJSON.c:cJSON_Delete",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:parse_object",
+      "target": "cJSON.c:parse_string",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:parse_object",
+      "target": "cJSON.c:parse_value",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:parse_object",
+      "target": "cJSON.c:cJSON_New_Item",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:parse_object",
+      "target": "cJSON.c:buffer_skip_whitespace",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:print_object",
+      "target": "cJSON.c:update_offset",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:print_object",
+      "target": "cJSON.c:print_string_ptr",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:print_object",
+      "target": "cJSON.c:ensure",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:print_object",
+      "target": "cJSON.c:print_value",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_GetArrayItem",
+      "target": "cJSON.c:get_array_item",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:get_object_item",
+      "target": "cJSON.c:case_insensitive_strcmp",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_GetObjectItem",
+      "target": "cJSON.c:get_object_item",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_GetObjectItemCaseSensitive",
+      "target": "cJSON.c:get_object_item",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_HasObjectItem",
+      "target": "cJSON.c:cJSON_GetObjectItem",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:create_reference",
+      "target": "cJSON.c:cJSON_New_Item",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:add_item_to_array",
+      "target": "cJSON.c:suffix_object",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_AddItemToArray",
+      "target": "cJSON.c:add_item_to_array",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:add_item_to_object",
+      "target": "cJSON.c:add_item_to_array",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:add_item_to_object",
+      "target": "cJSON.c:cast_away_const",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:add_item_to_object",
+      "target": "cJSON.c:cJSON_strdup",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_AddItemToObject",
+      "target": "cJSON.c:add_item_to_object",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_AddItemToObjectCS",
+      "target": "cJSON.c:add_item_to_object",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_AddItemReferenceToArray",
+      "target": "cJSON.c:add_item_to_array",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_AddItemReferenceToArray",
+      "target": "cJSON.c:create_reference",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_AddItemReferenceToObject",
+      "target": "cJSON.c:add_item_to_object",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_AddItemReferenceToObject",
+      "target": "cJSON.c:create_reference",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_AddNullToObject",
+      "target": "cJSON.c:add_item_to_object",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_AddNullToObject",
+      "target": "cJSON.c:cJSON_CreateNull",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_AddNullToObject",
+      "target": "cJSON.c:cJSON_Delete",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_AddTrueToObject",
+      "target": "cJSON.c:add_item_to_object",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_AddTrueToObject",
+      "target": "cJSON.c:cJSON_CreateTrue",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_AddTrueToObject",
+      "target": "cJSON.c:cJSON_Delete",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_AddFalseToObject",
+      "target": "cJSON.c:add_item_to_object",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_AddFalseToObject",
+      "target": "cJSON.c:cJSON_Delete",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_AddFalseToObject",
+      "target": "cJSON.c:cJSON_CreateFalse",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_AddBoolToObject",
+      "target": "cJSON.c:add_item_to_object",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_AddBoolToObject",
+      "target": "cJSON.c:cJSON_Delete",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_AddBoolToObject",
+      "target": "cJSON.c:cJSON_CreateBool",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_AddNumberToObject",
+      "target": "cJSON.c:add_item_to_object",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_AddNumberToObject",
+      "target": "cJSON.c:cJSON_Delete",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_AddNumberToObject",
+      "target": "cJSON.c:cJSON_CreateNumber",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_AddStringToObject",
+      "target": "cJSON.c:add_item_to_object",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_AddStringToObject",
+      "target": "cJSON.c:cJSON_Delete",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_AddStringToObject",
+      "target": "cJSON.c:cJSON_CreateString",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_AddRawToObject",
+      "target": "cJSON.c:add_item_to_object",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_AddRawToObject",
+      "target": "cJSON.c:cJSON_CreateRaw",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_AddRawToObject",
+      "target": "cJSON.c:cJSON_Delete",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_AddObjectToObject",
+      "target": "cJSON.c:add_item_to_object",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_AddObjectToObject",
+      "target": "cJSON.c:cJSON_Delete",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_AddObjectToObject",
+      "target": "cJSON.c:cJSON_CreateObject",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_AddArrayToObject",
+      "target": "cJSON.c:add_item_to_object",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_AddArrayToObject",
+      "target": "cJSON.c:cJSON_CreateArray",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_AddArrayToObject",
+      "target": "cJSON.c:cJSON_Delete",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_DetachItemFromArray",
+      "target": "cJSON.c:cJSON_DetachItemViaPointer",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_DetachItemFromArray",
+      "target": "cJSON.c:get_array_item",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_DeleteItemFromArray",
+      "target": "cJSON.c:cJSON_Delete",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_DeleteItemFromArray",
+      "target": "cJSON.c:cJSON_DetachItemFromArray",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_DetachItemFromObject",
+      "target": "cJSON.c:cJSON_DetachItemViaPointer",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_DetachItemFromObject",
+      "target": "cJSON.c:cJSON_GetObjectItem",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_DetachItemFromObjectCaseSensitive",
+      "target": "cJSON.c:cJSON_GetObjectItemCaseSensitive",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_DetachItemFromObjectCaseSensitive",
+      "target": "cJSON.c:cJSON_DetachItemViaPointer",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_DeleteItemFromObject",
+      "target": "cJSON.c:cJSON_Delete",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_DeleteItemFromObject",
+      "target": "cJSON.c:cJSON_DetachItemFromObject",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_DeleteItemFromObjectCaseSensitive",
+      "target": "cJSON.c:cJSON_DetachItemFromObjectCaseSensitive",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_DeleteItemFromObjectCaseSensitive",
+      "target": "cJSON.c:cJSON_Delete",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_InsertItemInArray",
+      "target": "cJSON.c:add_item_to_array",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_InsertItemInArray",
+      "target": "cJSON.c:get_array_item",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_ReplaceItemViaPointer",
+      "target": "cJSON.c:cJSON_Delete",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_ReplaceItemInArray",
+      "target": "cJSON.c:get_array_item",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_ReplaceItemInArray",
+      "target": "cJSON.c:cJSON_ReplaceItemViaPointer",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:replace_item_in_object",
+      "target": "cJSON.c:get_object_item",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:replace_item_in_object",
+      "target": "cJSON.c:cJSON_free",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:replace_item_in_object",
+      "target": "cJSON.c:cJSON_ReplaceItemViaPointer",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:replace_item_in_object",
+      "target": "cJSON.c:cJSON_strdup",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_ReplaceItemInObject",
+      "target": "cJSON.c:replace_item_in_object",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_ReplaceItemInObjectCaseSensitive",
+      "target": "cJSON.c:replace_item_in_object",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_CreateNull",
+      "target": "cJSON.c:cJSON_New_Item",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_CreateTrue",
+      "target": "cJSON.c:cJSON_New_Item",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_CreateFalse",
+      "target": "cJSON.c:cJSON_New_Item",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_CreateBool",
+      "target": "cJSON.c:cJSON_New_Item",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_CreateNumber",
+      "target": "cJSON.c:cJSON_New_Item",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_CreateString",
+      "target": "cJSON.c:cJSON_Delete",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_CreateString",
+      "target": "cJSON.c:cJSON_New_Item",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_CreateString",
+      "target": "cJSON.c:cJSON_strdup",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_CreateStringReference",
+      "target": "cJSON.c:cast_away_const",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_CreateStringReference",
+      "target": "cJSON.c:cJSON_New_Item",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_CreateObjectReference",
+      "target": "cJSON.c:cast_away_const",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_CreateObjectReference",
+      "target": "cJSON.c:cJSON_New_Item",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_CreateArrayReference",
+      "target": "cJSON.c:cast_away_const",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_CreateArrayReference",
+      "target": "cJSON.c:cJSON_New_Item",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_CreateRaw",
+      "target": "cJSON.c:cJSON_Delete",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_CreateRaw",
+      "target": "cJSON.c:cJSON_New_Item",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_CreateRaw",
+      "target": "cJSON.c:cJSON_strdup",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_CreateArray",
+      "target": "cJSON.c:cJSON_New_Item",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_CreateObject",
+      "target": "cJSON.c:cJSON_New_Item",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_CreateIntArray",
+      "target": "cJSON.c:suffix_object",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_CreateIntArray",
+      "target": "cJSON.c:cJSON_Delete",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_CreateIntArray",
+      "target": "cJSON.c:cJSON_CreateArray",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_CreateIntArray",
+      "target": "cJSON.c:cJSON_CreateNumber",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_CreateFloatArray",
+      "target": "cJSON.c:suffix_object",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_CreateFloatArray",
+      "target": "cJSON.c:cJSON_Delete",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_CreateFloatArray",
+      "target": "cJSON.c:cJSON_CreateArray",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_CreateFloatArray",
+      "target": "cJSON.c:cJSON_CreateNumber",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_CreateDoubleArray",
+      "target": "cJSON.c:suffix_object",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_CreateDoubleArray",
+      "target": "cJSON.c:cJSON_Delete",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_CreateDoubleArray",
+      "target": "cJSON.c:cJSON_CreateArray",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_CreateDoubleArray",
+      "target": "cJSON.c:cJSON_CreateNumber",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_CreateStringArray",
+      "target": "cJSON.c:cJSON_Delete",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_CreateStringArray",
+      "target": "cJSON.c:cJSON_CreateArray",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_CreateStringArray",
+      "target": "cJSON.c:cJSON_CreateString",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_CreateStringArray",
+      "target": "cJSON.c:suffix_object",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_Duplicate",
+      "target": "cJSON.c:cJSON_Duplicate_rec",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_Duplicate_rec",
+      "target": "cJSON.c:cJSON_Duplicate_rec",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_Duplicate_rec",
+      "target": "cJSON.c:cJSON_Delete",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_Duplicate_rec",
+      "target": "cJSON.c:cJSON_New_Item",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_Duplicate_rec",
+      "target": "cJSON.c:cJSON_strdup",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_Minify",
+      "target": "cJSON.c:minify_string",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_Minify",
+      "target": "cJSON.c:skip_oneline_comment",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_Minify",
+      "target": "cJSON.c:skip_multiline_comment",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_Compare",
+      "target": "cJSON.c:compare_double",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_Compare",
+      "target": "cJSON.c:cJSON_Compare",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON.c:cJSON_Compare",
+      "target": "cJSON.c:get_object_item",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:cJSONUtils_strdup",
+      "target": "cJSON.c:cJSON_malloc",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:cJSONUtils_FindPointerFromObjectTo",
+      "target": "cJSON.c:cJSON_IsObject",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:cJSONUtils_FindPointerFromObjectTo",
+      "target": "cJSON.c:cJSON_IsArray",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:cJSONUtils_FindPointerFromObjectTo",
+      "target": "cJSON_Utils.c:pointer_encoded_length",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:cJSONUtils_FindPointerFromObjectTo",
+      "target": "cJSON.c:cJSON_malloc",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:cJSONUtils_FindPointerFromObjectTo",
+      "target": "cJSON_Utils.c:cJSONUtils_FindPointerFromObjectTo",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:cJSONUtils_FindPointerFromObjectTo",
+      "target": "cJSON_Utils.c:encode_string_as_pointer",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:cJSONUtils_FindPointerFromObjectTo",
+      "target": "cJSON_Utils.c:cJSONUtils_strdup",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:cJSONUtils_FindPointerFromObjectTo",
+      "target": "cJSON.c:cJSON_free",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:get_item_from_pointer",
+      "target": "cJSON.c:cJSON_IsObject",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:get_item_from_pointer",
+      "target": "cJSON.c:cJSON_IsArray",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:get_item_from_pointer",
+      "target": "cJSON_Utils.c:decode_array_index_from_pointer",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:get_item_from_pointer",
+      "target": "cJSON_Utils.c:compare_pointers",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:get_item_from_pointer",
+      "target": "cJSON_Utils.c:get_array_item",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:cJSONUtils_GetPointer",
+      "target": "cJSON_Utils.c:get_item_from_pointer",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:cJSONUtils_GetPointerCaseSensitive",
+      "target": "cJSON_Utils.c:get_item_from_pointer",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:detach_path",
+      "target": "cJSON.c:cJSON_IsObject",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:detach_path",
+      "target": "cJSON.c:cJSON_IsArray",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:detach_path",
+      "target": "cJSON_Utils.c:decode_array_index_from_pointer",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:detach_path",
+      "target": "cJSON_Utils.c:decode_pointer_inplace",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:detach_path",
+      "target": "cJSON_Utils.c:detach_item_from_array",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:detach_path",
+      "target": "cJSON_Utils.c:get_item_from_pointer",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:detach_path",
+      "target": "cJSON_Utils.c:cJSONUtils_strdup",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:detach_path",
+      "target": "cJSON.c:cJSON_DetachItemFromObject",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:detach_path",
+      "target": "cJSON.c:cJSON_free",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:sort_list",
+      "target": "cJSON_Utils.c:compare_strings",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:sort_list",
+      "target": "cJSON_Utils.c:sort_list",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:sort_object",
+      "target": "cJSON_Utils.c:sort_list",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:compare_json",
+      "target": "cJSON_Utils.c:compare_double",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:compare_json",
+      "target": "cJSON_Utils.c:sort_object",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:compare_json",
+      "target": "cJSON_Utils.c:compare_strings",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:compare_json",
+      "target": "cJSON_Utils.c:compare_json",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:insert_item_in_array",
+      "target": "cJSON.c:cJSON_AddItemToArray",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:get_object_item",
+      "target": "cJSON.c:cJSON_GetObjectItemCaseSensitive",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:get_object_item",
+      "target": "cJSON.c:cJSON_GetObjectItem",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:decode_patch_operation",
+      "target": "cJSON.c:cJSON_IsString",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:decode_patch_operation",
+      "target": "cJSON_Utils.c:get_object_item",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:overwrite_item",
+      "target": "cJSON.c:cJSON_Delete",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:overwrite_item",
+      "target": "cJSON.c:cJSON_free",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:apply_patch",
+      "target": "cJSON.c:cJSON_Delete",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:apply_patch",
+      "target": "cJSON_Utils.c:decode_array_index_from_pointer",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:apply_patch",
+      "target": "cJSON_Utils.c:cJSONUtils_strdup",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:apply_patch",
+      "target": "cJSON.c:cJSON_AddItemToObject",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:apply_patch",
+      "target": "cJSON.c:cJSON_DeleteItemFromObject",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:apply_patch",
+      "target": "cJSON_Utils.c:get_item_from_pointer",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:apply_patch",
+      "target": "cJSON_Utils.c:get_object_item",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:apply_patch",
+      "target": "cJSON.c:cJSON_DeleteItemFromObjectCaseSensitive",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:apply_patch",
+      "target": "cJSON.c:cJSON_free",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:apply_patch",
+      "target": "cJSON.c:cJSON_IsObject",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:apply_patch",
+      "target": "cJSON_Utils.c:decode_pointer_inplace",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:apply_patch",
+      "target": "cJSON.c:cJSON_IsString",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:apply_patch",
+      "target": "cJSON_Utils.c:detach_path",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:apply_patch",
+      "target": "cJSON_Utils.c:compare_json",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:apply_patch",
+      "target": "cJSON.c:cJSON_IsArray",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:apply_patch",
+      "target": "cJSON_Utils.c:decode_patch_operation",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:apply_patch",
+      "target": "cJSON.c:cJSON_AddItemToArray",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:apply_patch",
+      "target": "cJSON_Utils.c:overwrite_item",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:apply_patch",
+      "target": "cJSON_Utils.c:insert_item_in_array",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:apply_patch",
+      "target": "cJSON.c:cJSON_Duplicate",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:cJSONUtils_ApplyPatches",
+      "target": "cJSON.c:cJSON_IsArray",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:cJSONUtils_ApplyPatches",
+      "target": "cJSON_Utils.c:apply_patch",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:cJSONUtils_ApplyPatchesCaseSensitive",
+      "target": "cJSON.c:cJSON_IsArray",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:cJSONUtils_ApplyPatchesCaseSensitive",
+      "target": "cJSON_Utils.c:apply_patch",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:compose_patch",
+      "target": "cJSON_Utils.c:pointer_encoded_length",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:compose_patch",
+      "target": "cJSON.c:cJSON_AddItemToArray",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:compose_patch",
+      "target": "cJSON.c:cJSON_Duplicate",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:compose_patch",
+      "target": "cJSON.c:cJSON_malloc",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:compose_patch",
+      "target": "cJSON_Utils.c:encode_string_as_pointer",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:compose_patch",
+      "target": "cJSON.c:cJSON_CreateString",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:compose_patch",
+      "target": "cJSON.c:cJSON_AddItemToObject",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:compose_patch",
+      "target": "cJSON.c:cJSON_free",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:compose_patch",
+      "target": "cJSON.c:cJSON_CreateObject",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:cJSONUtils_AddPatchToArray",
+      "target": "cJSON_Utils.c:compose_patch",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:create_patches",
+      "target": "cJSON_Utils.c:pointer_encoded_length",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:create_patches",
+      "target": "cJSON_Utils.c:compare_double",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:create_patches",
+      "target": "cJSON_Utils.c:sort_object",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:create_patches",
+      "target": "cJSON.c:cJSON_malloc",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:create_patches",
+      "target": "cJSON_Utils.c:encode_string_as_pointer",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:create_patches",
+      "target": "cJSON_Utils.c:compose_patch",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:create_patches",
+      "target": "cJSON_Utils.c:compare_strings",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:create_patches",
+      "target": "cJSON.c:cJSON_free",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:create_patches",
+      "target": "cJSON_Utils.c:create_patches",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:cJSONUtils_GeneratePatches",
+      "target": "cJSON.c:cJSON_CreateArray",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:cJSONUtils_GeneratePatches",
+      "target": "cJSON_Utils.c:create_patches",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:cJSONUtils_GeneratePatchesCaseSensitive",
+      "target": "cJSON.c:cJSON_CreateArray",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:cJSONUtils_GeneratePatchesCaseSensitive",
+      "target": "cJSON_Utils.c:create_patches",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:cJSONUtils_SortObject",
+      "target": "cJSON_Utils.c:sort_object",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:cJSONUtils_SortObjectCaseSensitive",
+      "target": "cJSON_Utils.c:sort_object",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:merge_patch",
+      "target": "cJSON.c:cJSON_IsObject",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:merge_patch",
+      "target": "cJSON.c:cJSON_Delete",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:merge_patch",
+      "target": "cJSON.c:cJSON_DetachItemFromObjectCaseSensitive",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:merge_patch",
+      "target": "cJSON_Utils.c:merge_patch",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:merge_patch",
+      "target": "cJSON.c:cJSON_AddItemToObject",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:merge_patch",
+      "target": "cJSON.c:cJSON_DetachItemFromObject",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:merge_patch",
+      "target": "cJSON.c:cJSON_Duplicate",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:merge_patch",
+      "target": "cJSON.c:cJSON_DeleteItemFromObjectCaseSensitive",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:merge_patch",
+      "target": "cJSON.c:cJSON_DeleteItemFromObject",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:merge_patch",
+      "target": "cJSON.c:cJSON_CreateObject",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:merge_patch",
+      "target": "cJSON.c:cJSON_IsNull",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:cJSONUtils_MergePatch",
+      "target": "cJSON_Utils.c:merge_patch",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:cJSONUtils_MergePatchCaseSensitive",
+      "target": "cJSON_Utils.c:merge_patch",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:generate_merge_patch",
+      "target": "cJSON.c:cJSON_IsObject",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:generate_merge_patch",
+      "target": "cJSON.c:cJSON_AddItemToObject",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:generate_merge_patch",
+      "target": "cJSON.c:cJSON_Delete",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:generate_merge_patch",
+      "target": "cJSON_Utils.c:sort_object",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:generate_merge_patch",
+      "target": "cJSON.c:cJSON_CreateNull",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:generate_merge_patch",
+      "target": "cJSON.c:cJSON_Duplicate",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:generate_merge_patch",
+      "target": "cJSON_Utils.c:cJSONUtils_GenerateMergePatch",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:generate_merge_patch",
+      "target": "cJSON_Utils.c:compare_json",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:generate_merge_patch",
+      "target": "cJSON.c:cJSON_CreateObject",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:cJSONUtils_GenerateMergePatch",
+      "target": "cJSON_Utils.c:generate_merge_patch",
+      "kind": "call"
+    },
+    {
+      "source": "cJSON_Utils.c:cJSONUtils_GenerateMergePatchCaseSensitive",
+      "target": "cJSON_Utils.c:generate_merge_patch",
+      "kind": "call"
+    }
+  ],
+  "cycles": [
+    [
+      "cJSON.c:parse_array",
+      "cJSON.c:parse_object",
+      "cJSON.c:parse_value"
+    ],
+    [
+      "cJSON.c:print_array",
+      "cJSON.c:print_object",
+      "cJSON.c:print_value"
+    ],
+    [
+      "cJSON_Utils.c:cJSONUtils_GenerateMergePatch",
+      "cJSON_Utils.c:generate_merge_patch"
+    ]
+  ],
+  "hotspots": [
+    {
+      "file": "cJSON.c",
+      "churn": 445,
+      "max_complexity": 33,
+      "score": 14685
+    },
+    {
+      "file": "cJSON_Utils.c",
+      "churn": 146,
+      "max_complexity": 37,
+      "score": 5402
+    }
+  ]
+}

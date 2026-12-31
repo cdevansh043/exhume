@@ -1,6 +1,18 @@
+# Python
 .venv/
 __pycache__/
 .pytest_cache/
+
+# Analysis target (cloned separately)
 cJSON/
+
+# Local scratch
 .DS_Store
 notes/
+
+# Root-level export only; the pre-exported dataset in frontend/public is tracked
+/project.json
+
+# Frontend build output
+frontend/node_modules/
+frontend/dist/
