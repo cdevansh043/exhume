@@ -31,7 +31,7 @@ export function useProjectData(): LoadState {
     (async () => {
       let res: Response;
       try {
-        res = await fetch('/project.json');
+        res = await fetch(`${import.meta.env.BASE_URL}project.json`);
       } catch (e) {
         set({ kind: 'error', message: `Failed to load project.json: ${errorText(e)}` });
         return;
