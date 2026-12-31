@@ -126,7 +126,7 @@ Build the Callgraph Viewer in `/frontend` with React, strict TypeScript, and Vit
   - Pass handlers to GraphTab, HotspotsTab, and DeadCodeTab
   - _Requirements: 1.2, 1.3, 3.7, 4.7, 5.7, 6.3, 6.6_
 
-- [x] 8. Final verification
+- [ ] 8. Final verification
   - Run `npm run build` and `npx tsc --noEmit` in `/frontend` and fix all errors
   - Check that no component file exceeds about 150 lines and that `package.json` lists only `cytoscape` as the extra runtime dependency
   - Open the app with the sample `project.json` and check each feature manually: graph rendering, node click panel, caller/callee navigation, both tabs, search, file filter, legend
