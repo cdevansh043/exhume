@@ -39,6 +39,8 @@ export function useCytoscape(opts: UseCytoscapeOptions): void {
       elements: [],
     });
     cy.on('tap', 'node', (evt) => onSelectRef.current(evt.target.id()));
+    cy.on('mouseover', 'node', (evt) => evt.target.addClass('hover'));
+    cy.on('mouseout', 'node', (evt) => evt.target.removeClass('hover'));
     cy.on('tap', (evt) => {
       if (evt.target === cy) onClearRef.current();
     });
@@ -79,6 +81,13 @@ export function useCytoscape(opts: UseCytoscapeOptions): void {
     if (!cy) return;
     cy.nodes().removeClass('selected');
     if (selectedId) cy.getElementById(selectedId).addClass('selected');
+    // Neighborhood focus: fade everything except the selection and its neighbors.
+    cy.elements().removeClass('faded highlight');
+    const node = selectedId ? cy.getElementById(selectedId) : null;
+    if (node && node.nonempty()) {
+      cy.elements().addClass('faded');
+      node.closedNeighborhood().removeClass('faded').addClass('highlight');
+    }
   }, [selectedId, elements]);
 
   // Center and zoom on request.

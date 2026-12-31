@@ -9,9 +9,11 @@ export const STATUS_COLORS: Record<Status, string> = {
 export const CYCLE_COLOR = '#fb8c00';
 export const SELECTED_COLOR = '#ffffff';
 export const EDGE_COLOR = '#607080';
+export const HIGHLIGHT_EDGE_COLOR = '#b0c4d8';
+export const LABEL_COLOR = '#d0d8e0';
 
 export const STATUS_LABELS: Record<Status, string> = {
-  live: 'Live',
-  public_api: 'Public API',
-  dead: 'Dead',
+  live: 'Internal',
+  public_api: 'Public API (unused internally)',
+  dead: 'Dead (static, unused)',
 };

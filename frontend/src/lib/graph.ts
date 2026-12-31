@@ -3,6 +3,7 @@ import type { FunctionRecord, ProjectData } from '../types';
 import { cycleIdSet } from './relations';
 
 export const MIN_NODE_SIZE = 16;
+export const HUB_FAN_IN = 5;
 
 export function nodeSize(fanIn: number): number {
   return MIN_NODE_SIZE + 7 * Math.sqrt(Math.max(fanIn, 0));
@@ -33,6 +34,7 @@ export function buildElements(
       size: nodeSize(f.fan_in),
       status: f.status,
       inCycle: inCycle.has(f.id),
+      hub: f.fan_in >= HUB_FAN_IN,
     },
   }));
 

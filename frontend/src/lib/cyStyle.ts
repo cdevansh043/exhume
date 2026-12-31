@@ -1,5 +1,9 @@
 import type { StylesheetJson } from 'cytoscape';
-import { CYCLE_COLOR, EDGE_COLOR, SELECTED_COLOR, STATUS_COLORS } from './theme';
+import {
+  CYCLE_COLOR,
+  EDGE_COLOR,
+  HIGHLIGHT_EDGE_COLOR,
+  LABEL_COLOR, SELECTED_COLOR, STATUS_COLORS } from './theme';
 
 export const cyStyle: StylesheetJson = [
   {
@@ -26,11 +30,27 @@ export const cyStyle: StylesheetJson = [
       'underlay-color': SELECTED_COLOR,
       'underlay-opacity': 0.25,
       'underlay-padding': 6,
+    },
+  },
+  {
+    selector: 'node[?hub], node.hover, node.highlight, node.selected',
+    style: {
       label: 'data(label)',
-      color: SELECTED_COLOR,
-      'font-size': 11,
+      color: LABEL_COLOR,
+      'font-size': 9,
       'text-valign': 'bottom',
       'text-margin-y': 4,
+    },
+  },
+  { selector: 'node.faded', style: { opacity: 0.15, label: '' } },
+  { selector: 'edge.faded', style: { opacity: 0.05, 'target-arrow-shape': 'none' } },
+  {
+    selector: 'edge.highlight',
+    style: {
+      opacity: 1,
+      width: 2,
+      'line-color': HIGHLIGHT_EDGE_COLOR,
+      'target-arrow-color': HIGHLIGHT_EDGE_COLOR,
     },
   },
   {

@@ -3,7 +3,11 @@ import { CYCLE_COLOR, STATUS_COLORS, STATUS_LABELS } from '../lib/theme';
 
 const STATUSES: Status[] = ['live', 'public_api', 'dead'];
 
-export default function Legend() {
+interface LegendProps {
+  counts: Record<Status, number>;
+}
+
+export default function Legend({ counts }: LegendProps) {
   return (
     <div className="legend" aria-label="Graph legend">
       <ul className="legend-list">
@@ -13,7 +17,7 @@ export default function Legend() {
               className="legend-swatch"
               style={{ backgroundColor: STATUS_COLORS[s] }}
             />
-            {STATUS_LABELS[s]}
+            {STATUS_LABELS[s]} ({counts[s]})
           </li>
         ))}
         <li className="legend-item">
