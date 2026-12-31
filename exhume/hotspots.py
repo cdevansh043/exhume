@@ -5,6 +5,19 @@ from pathlib import Path
 from exhume.callgraph import FunctionInfo, extract_call_graph
 from exhume.git_history import file_churn
 
+DEFAULT_EXCLUDES: tuple[str, ...] = (
+    "tests",
+    "test",
+    "fuzzing",
+    "build",
+    ".git",
+    "vendor",
+    "third_party",
+    "examples",
+    "test.c",
+    "test_utils.c",
+)
+
 @dataclass
 class FileHotspot:
     file: str
@@ -13,25 +26,38 @@ class FileHotspot:
     raw_score: int
     combined_rank: int
 
+def _is_excluded(rel_path: Path, exclude_set: set[str]) -> bool:
+    return any(part in exclude_set for part in rel_path.parts)
+
 def analyze_directory(
     root: Path | str,
+    exclude: list[str] | tuple[str, ...] | None = DEFAULT_EXCLUDES,
 ) -> tuple[list[FunctionInfo], dict[str, set[str]]]:
     root_path = Path(root)
+    exclude_set = set(exclude) if exclude is not None else set()
     all_functions: list[FunctionInfo] = []
     global_refs_by_file: dict[str, set[str]] = {}
 
     for c_file in sorted(root_path.rglob("*.c")):
-        rel_path = str(c_file.relative_to(root_path))
-        funcs, globally_ref = extract_call_graph(c_file.read_bytes(), file=rel_path)
+        rel_path = c_file.relative_to(root_path)
+        if _is_excluded(rel_path, exclude_set):
+            continue
+
+        rel_str = str(rel_path)
+        funcs, globally_ref = extract_call_graph(c_file.read_bytes(), file=rel_str)
         all_functions.extend(funcs)
         if globally_ref:
-            global_refs_by_file[rel_path] = globally_ref
+            global_refs_by_file[rel_str] = globally_ref
 
     return all_functions, global_refs_by_file
 
-def compute_hotspots(repo: Path | str, max_files: int = 25) -> list[FileHotspot]:
+def compute_hotspots(
+    repo: Path | str,
+    max_files: int = 25,
+    exclude: list[str] | tuple[str, ...] | None = DEFAULT_EXCLUDES,
+) -> list[FileHotspot]:
     churn_counts = file_churn(repo, max_files=max_files)
-    all_functions, _ = analyze_directory(repo)
+    all_functions, _ = analyze_directory(repo, exclude=exclude)
 
     max_comp_by_file: dict[str, int] = {}
     for fn in all_functions:
