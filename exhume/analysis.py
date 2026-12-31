@@ -1,27 +1,67 @@
+from __future__ import annotations
+
 import networkx as nx
 from exhume.callgraph import FunctionInfo
 
+def _node_key(fn: FunctionInfo) -> str:
+    if fn.is_static and fn.file:
+        return f"{fn.file}:{fn.name}"
+    return fn.name
+
 def build_graph(
-    call_dict: dict[str, FunctionInfo],
-    referenced_globally: set[str] | None = None,
+    functions: list[FunctionInfo],
+    referenced_globally: set[str] | dict[str, set[str]] | None = None,
 ) -> nx.DiGraph:
-    g = nx.DiGraph(referenced_globally=referenced_globally or set())
+    g = nx.DiGraph()
 
-    for caller, info in call_dict.items():
-        g.add_node(caller, defined=True, is_static=info.is_static)
+    # Track static keys per (file, name) so calls resolve to local static functions first
+    static_lookup: dict[tuple[str, str], str] = {}
+    resolved_global_refs: set[str] = set()
 
-    for caller, info in call_dict.items():
-        for callee in info.calls:
-            if callee not in g:
-                g.add_node(callee, defined=False, is_static=False)
-            g.add_edge(caller, callee, kind="call")
+    for fn in functions:
+        key = _node_key(fn)
+        if fn.is_static:
+            static_lookup[(fn.file, fn.name)] = key
 
-        for ref in info.refs:
-            if ref not in g:
-                g.add_node(ref, defined=False, is_static=False)
-            # Only add kind="ref" if not already called directly by the same caller
-            if not g.has_edge(caller, ref):
-                g.add_edge(caller, ref, kind="ref")
+        if key in g:
+            # Merge duplicate #ifdef definitions of the same function
+            g.nodes[key]["is_static"] = g.nodes[key]["is_static"] or fn.is_static
+        else:
+            g.add_node(
+                key,
+                name=fn.name,
+                file=fn.file,
+                defined=True,
+                is_static=fn.is_static,
+            )
+
+    if isinstance(referenced_globally, dict):
+        for file_path, names in referenced_globally.items():
+            for name in names:
+                resolved_global_refs.add(static_lookup.get((file_path, name), name))
+    elif referenced_globally:
+        for name in referenced_globally:
+            # If only a single-file set was passed, match any static or global name
+            matched = [k for (f, n), k in static_lookup.items() if n == name]
+            resolved_global_refs.update(matched if matched else [name])
+
+    g.graph["referenced_globally"] = resolved_global_refs
+
+    for fn in functions:
+        caller_key = _node_key(fn)
+
+        for callee in fn.calls:
+            callee_key = static_lookup.get((fn.file, callee), callee)
+            if callee_key not in g:
+                g.add_node(callee_key, name=callee, file="", defined=False, is_static=False)
+            g.add_edge(caller_key, callee_key, kind="call")
+
+        for ref in fn.refs:
+            ref_key = static_lookup.get((fn.file, ref), ref)
+            if ref_key not in g:
+                g.add_node(ref_key, name=ref, file="", defined=False, is_static=False)
+            if not g.has_edge(caller_key, ref_key):
+                g.add_edge(caller_key, ref_key, kind="ref")
 
     return g
 

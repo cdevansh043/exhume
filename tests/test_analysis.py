@@ -2,15 +2,15 @@ from exhume.callgraph import FunctionInfo, extract_call_graph
 from exhume.analysis import build_graph, fan_in_fan_out, find_cycles, unreferenced
 
 def test_analysis_on_handmade_graph():
-    call_dict = {
-        "a": FunctionInfo(name="a", is_static=True, calls={"b", "leaf"}, refs=set()),
-        "b": FunctionInfo(name="b", is_static=True, calls={"a"}, refs=set()),
-        "leaf": FunctionInfo(name="leaf", is_static=True, calls={"printf"}, refs=set()),
-        "dead_helper": FunctionInfo(name="dead_helper", is_static=True, calls=set(), refs=set()),
-        "public_entry": FunctionInfo(name="public_entry", is_static=False, calls={"a"}, refs=set()),
-    }
+    functions = [
+        FunctionInfo(name="a", is_static=True, calls={"b", "leaf"}, refs=set()),
+        FunctionInfo(name="b", is_static=True, calls={"a"}, refs=set()),
+        FunctionInfo(name="leaf", is_static=True, calls={"printf"}, refs=set()),
+        FunctionInfo(name="dead_helper", is_static=True, calls=set(), refs=set()),
+        FunctionInfo(name="public_entry", is_static=False, calls={"a"}, refs=set()),
+    ]
+    g = build_graph(functions)
 
-    g = build_graph(call_dict)
 
     assert g.nodes["a"]["defined"] is True
     assert g.nodes["printf"]["defined"] is False
