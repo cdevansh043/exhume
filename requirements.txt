@@ -1,0 +1,4 @@
+tree-sitter
+tree-sitter-c
+networkx
+pytest
